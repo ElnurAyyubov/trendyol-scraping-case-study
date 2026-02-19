@@ -9,7 +9,7 @@ Instead of focusing only on a “working scraper”, the goal is to document:
 - the technical limitations encountered,
 - and the engineering decisions made when traditional approaches failed.
 
-The target platform for this study was :contentReference[oaicite:0]{index=0}.
+The target platform for this study was **trendyol.com**
 
 ---
 
@@ -78,7 +78,7 @@ This distinction is critical when designing scraping systems.
 
 ---
 
-## Final Solution
+## Proposed Solution (not yet done)
 
 ### Browser Automation
 
@@ -90,12 +90,6 @@ A browser-based approach was implemented using Playwright:
 This allowed:
 - Reliable access to price data
 - Accurate extraction without bypassing security mechanisms
-
-Trade-offs:
-- Slower than HTTP scraping
-- Higher resource usage
-- More complex setup
-
 ---
 
 ## What This Project Demonstrates
