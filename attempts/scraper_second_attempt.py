@@ -8,7 +8,7 @@ product_url = "some trendyol product"
 # Extract productId from URL
 product_id = re.search(r"-p-(\d+)", product_url).group(1)
 
-print("Product ID:", product_id)
+print("Product ID - ", product_id)
 
 # During exploration, several internal API endpoints were identified via browser DevTools
 # (e.g. pricing and installment-related services). BASE_URL variable was keeping one of the API endpoints

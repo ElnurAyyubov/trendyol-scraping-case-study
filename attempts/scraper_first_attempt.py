@@ -41,7 +41,7 @@ def get_product_details(product_url: str) -> dict:
         # Basic check of discounts to print accordingly
         if(old_price != ""):
             print(title)
-            print("DISCOUNT!")
+            print("!DISCOUNT!")
             print(f"from ${old_price} TL to ${current_price} TL")
         else:
             print(title)
